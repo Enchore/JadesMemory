@@ -5,7 +5,7 @@
 
 以自己的知識庫支援多個 AI Agent 的本地優先持久記憶基礎設施。
 
-由 **Enchore Jade**（GitHub：[Enchore](https://github.com/Enchore)）發起與開發，採 MIT License。首個計畫版本為 **v0.1.0**；目前本地候選版尚未上傳或發布。
+由 **Enchore Jade**（GitHub：[Enchore](https://github.com/Enchore)）發起與開發，採 MIT License。首個計畫版本為 **v0.1.0**；目前開發候選版正在審查，尚未公開發布。
 
 ## 理念與目前能力
 

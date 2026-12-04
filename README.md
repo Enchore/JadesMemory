@@ -5,7 +5,7 @@
 
 An open-source, local-first memory infrastructure for AI agents, powered by your own knowledge vault.
 
-Founded and developed by **Enchore Jade** ([Enchore](https://github.com/Enchore)). MIT licensed. Planned first release: **v0.1.0**. The local candidate is not yet uploaded or published.
+Founded and developed by **Enchore Jade** ([Enchore](https://github.com/Enchore)). MIT licensed. Planned first release: **v0.1.0**. The candidate is under development review; no public release has been published.
 
 ## Purpose and current scope
 

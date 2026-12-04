@@ -1,7 +1,7 @@
 {
   "version": 1,
   "project_version": "0.1.0",
-  "publication": "not_authorized",
+  "publication": "public-source; v0.1.0-release-authorized",
   "manifest_policy": "This file is excluded from its own file hashes; verify it through Git or an external digest.",
   "files": [
     {
@@ -21,8 +21,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "552520cf318d06d949bd5ba8004b3df9ed776bdbdb859a6ecf78cbd8bb0f54f7",
-      "bytes": 569
+      "sha256": "948266ef12c22e3c797bbd9ff3d43235b2462c886f3777a2ed0919e751e5cda4",
+      "bytes": 982
     },
     {
       "path": "constraints/windows-py311.lock",
@@ -51,8 +51,8 @@
     },
     {
       "path": "docs/github-release-plan.md",
-      "sha256": "2c6dc4fded4edac93100f315820edb57227d7a31e76b86dff8d425772fd221bb",
-      "bytes": 1284
+      "sha256": "f009bca6c447a6a2812c9967c319559337c36f41a67ab8ae94d81c69aca8e26d",
+      "bytes": 1162
     },
     {
       "path": "docs/licenses.md",
@@ -81,8 +81,8 @@
     },
     {
       "path": "docs/testing-recovery.md",
-      "sha256": "d20e2f122189fff5780d804fcc2ffad45b767778e9445a95eb4573acb589c26e",
-      "bytes": 1160
+      "sha256": "93affaeda8cad1ffe1f3fb8072e9655679e89e13932c4d4230b85616774ad51f",
+      "bytes": 1320
     },
     {
       "path": "docs/tools.md",
@@ -141,13 +141,13 @@
     },
     {
       "path": "README.md",
-      "sha256": "427d22dd2615d774e13d6d2a10d36b2354e9e93f4dbb526d3c12bd2f556a5049",
-      "bytes": 5472
+      "sha256": "e4b34f9c005547c334fdf8578ab26aa0b245da85e4b96a0976bd22266e7199cd",
+      "bytes": 6195
     },
     {
       "path": "README.zh-TW.md",
-      "sha256": "96250457859daaaba00b468f28125f3b6a07735107760f44430eebc98cd19b37",
-      "bytes": 4754
+      "sha256": "cf27880ebbe524a19b569d4a4f24ac60e2fe00e9b3b2c63417583ef950710c7c",
+      "bytes": 5523
     },
     {
       "path": "scripts/ci_validate.py",
@@ -171,8 +171,8 @@
     },
     {
       "path": "SECURITY.md",
-      "sha256": "4a9dfa5716617c35d9c15616c85bd31022c9d1e815c5b85a850c1f2d64fec3c5",
-      "bytes": 1461
+      "sha256": "7e47590902d5bd1b2798ec7f02b491687fcc61deeaca185b933cbac6c95f46ea",
+      "bytes": 1323
     },
     {
       "path": "src/jadesmemory/__init__.py",

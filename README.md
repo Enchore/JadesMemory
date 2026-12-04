@@ -1,11 +1,13 @@
 # JadesMemory
 
+[![Release](https://img.shields.io/github/v/release/Enchore/JadesMemory)](https://github.com/Enchore/JadesMemory/releases) [![CI](https://github.com/Enchore/JadesMemory/actions/workflows/ci.yml/badge.svg)](https://github.com/Enchore/JadesMemory/actions/workflows/ci.yml) [![License](https://img.shields.io/github/license/Enchore/JadesMemory)](LICENSE) [![Python](https://img.shields.io/badge/python-3.11%2B-blue)](pyproject.toml)
+
 **Different agents. Shared memories.**
 **Your data, your control.**
 
 An open-source, local-first memory infrastructure for AI agents, powered by your own knowledge vault.
 
-Founded and developed by **Enchore Jade** ([Enchore](https://github.com/Enchore)). MIT licensed. Planned first release: **v0.1.0**. The candidate is under development review; no public release has been published.
+Founded and developed by **Enchore Jade** ([Enchore](https://github.com/Enchore)). MIT licensed. Public since **2026-12-05**. **v0.1.0 — Memory Foundation** is the first early development release, not a production-stability guarantee. [Release notes and source archives](https://github.com/Enchore/JadesMemory/releases/tag/v0.1.0).
 
 ## Purpose and current scope
 
@@ -51,6 +53,8 @@ MCP has no arbitrary-file tool or write tools, and starts no network listener. T
 
 [Obsidian MCP Connector pilot](docs/obsidian-integration.md) is separate, optional and not installed. Profiles are not read-only authorization; require explicit allowlists and refusal tests. No plugin may bypass Core governance or locks.
 
-Next: remote cross-platform CI, versioned production shadow evaluation, governed write proposals, verified source adapters, and optional semantic retrieval with explicit consent. macOS/Linux workflows are prepared; do not infer they ran from local Windows results. Native symlink tests may be skipped where privileges are unavailable; junction/reparse tests are separate evidence.
+Windows, macOS and Linux hosted CI have passed wheel and sdist installation tests, including native symlink escape checks. Each artifact runs 46 tests: Windows passes 46; macOS/Linux pass 45 and skip only the Windows-specific junction test. CI requires native symlink tests; local environments may lack privileges. Python 3.11 is tested; newer supported versions are not all individually verified.
+
+Next: versioned production shadow evaluation, governed write proposals, verified source adapters, and optional semantic retrieval with explicit consent.
 
 [Architecture](docs/architecture.md) · [Configuration](docs/configuration.md) · [Templates](templates/) · [Fictional Vault](examples/) · [Contributing](CONTRIBUTING.md) · [License](LICENSE) · [Third-party notices](THIRD_PARTY.md) · [Release plan](docs/github-release-plan.md).

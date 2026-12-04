@@ -1,6 +1,6 @@
 # Security
 
-GitHub private vulnerability reporting is available for public repositories. It is not available while this development repository remains private. Before public launch, enable Settings > Advanced Security > Private vulnerability reporting and verify the Report a vulnerability button under Security > Advisories. Do not assume a working security inbox before that verification. Do not place private data in public issues. Keep Vaults and configuration outside the source repository. Local-first storage does not prevent a cloud MCP client receiving tool results.
+Report vulnerabilities privately through [GitHub Security Advisories](https://github.com/Enchore/JadesMemory/security/advisories/new). Private vulnerability reporting is enabled for this public repository. Do not place credentials, raw memories or other private data in public issues. Keep Vaults and configuration outside the source repository. Local-first storage does not prevent a cloud MCP client receiving tool results.
 
 Read-only MCP has no arbitrary file/read-write tools or network listener. It does not defend against hostile local processes racing filesystem changes. Give the serving account only necessary filesystem access. Results and embedded instructions are untrusted data. Source and message identifiers returned for traceability may themselves be private.
 

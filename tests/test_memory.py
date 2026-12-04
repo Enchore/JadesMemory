@@ -55,7 +55,9 @@ class Fixture(unittest.TestCase):
  def test_symlink_denied_if_supported(self):
     link=self.vault/"Notes/linked"
     try:link.symlink_to(self.base,target_is_directory=True)
-    except (OSError,NotImplementedError):self.skipTest("symlink privilege unavailable")
+    except (OSError,NotImplementedError):
+     if os.environ.get("JADESMEMORY_REQUIRE_SYMLINK")=="1":self.fail("native symlink creation required by CI")
+     self.skipTest("symlink privilege unavailable")
     with self.assertRaises(AccessError):self.cfg.note_file("Notes/linked/config.md")
  def test_missing_source_rejected(self):
     data,_=self.view.snapshot();data["messages"]={};atomic_json(self.cfg.data_file(self.cfg.ledger),data)

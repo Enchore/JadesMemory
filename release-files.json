@@ -11,8 +11,8 @@
     },
     {
       "path": ".github/workflows/ci.yml",
-      "sha256": "f4bb9a03a772cc4e463923feeecb8fd4fc71bcc27bbd248bee07c966d5918cdd",
-      "bytes": 629
+      "sha256": "4a122982c53db07e2f10468bec139b300fd82a0caab63910134a90f0a47008f1",
+      "bytes": 700
     },
     {
       "path": ".gitignore",
@@ -150,6 +150,11 @@
       "bytes": 4742
     },
     {
+      "path": "scripts/ci_validate.py",
+      "sha256": "f373f7fa069024a999e9a8ceab0debe4cc6155bcad320cadde37f8b64bd08315",
+      "bytes": 4161
+    },
+    {
       "path": "scripts/generate_demo.py",
       "sha256": "def57246d84ed138538e39b80409d8aa9629d64757a5bc6288d43618bb3f6738",
       "bytes": 2173
@@ -245,9 +250,14 @@
       "bytes": 356
     },
     {
+      "path": "tests/test_crash_recovery.py",
+      "sha256": "33a54ddb565e5973f52ce692a36ac46771a55829d6f3faf206106cf08bce8817",
+      "bytes": 2517
+    },
+    {
       "path": "tests/test_memory.py",
-      "sha256": "29f72bdd00611e00136a2ef7abbc554b46411cd0c6687e44c0d2d2afbbaed4f4",
-      "bytes": 14927
+      "sha256": "b80686751112b98dabcfed2c6fbd4c3867194207c172423883108eed63690241",
+      "bytes": 15044
     },
     {
       "path": "tests/test_privacy.py",

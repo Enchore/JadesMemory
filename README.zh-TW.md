@@ -1,11 +1,13 @@
 # JadesMemory
 
+[![Release](https://img.shields.io/github/v/release/Enchore/JadesMemory)](https://github.com/Enchore/JadesMemory/releases) [![CI](https://github.com/Enchore/JadesMemory/actions/workflows/ci.yml/badge.svg)](https://github.com/Enchore/JadesMemory/actions/workflows/ci.yml) [![License](https://img.shields.io/github/license/Enchore/JadesMemory)](LICENSE) [![Python](https://img.shields.io/badge/python-3.11%2B-blue)](pyproject.toml)
+
 **Different agents. Shared memories.**
 **Your data, your control.**
 
 以自己的知識庫支援多個 AI Agent 的本地優先持久記憶基礎設施。
 
-由 **Enchore Jade**（GitHub：[Enchore](https://github.com/Enchore)）發起與開發，採 MIT License。首個計畫版本為 **v0.1.0**；目前開發候選版正在審查，尚未公開發布。
+由 **Enchore Jade**（GitHub：[Enchore](https://github.com/Enchore)）發起與開發，採 MIT License。專案於 **2026-12-05** 首次公開。**v0.1.0 — Memory Foundation** 是首個早期開發版本，不代表生產級穩定保證。[版本說明與原始碼封存檔](https://github.com/Enchore/JadesMemory/releases/tag/v0.1.0)。
 
 ## 理念與目前能力
 
@@ -51,6 +53,8 @@ jadesmemory-mcp --config examples/demo-config.json
 
 [Obsidian MCP Connector 試點](docs/obsidian-integration.md)獨立、選配且尚未安裝；profile 不等於唯讀權限，需明確白名單與拒絕測試，插件不得繞過 Core 治理及寫入鎖。
 
-後續：遠端跨平台 CI、固定版本生產影子驗證、受控寫入提案、來源適配器及明確同意後的可選語義檢索。macOS／Linux 工作流程已準備，不能把本地 Windows 結果當成遠端成功。缺少權限時原生符號連結測試可能跳過，junction／reparse 測試另列證據。
+Windows、macOS、Linux 遠端 CI 已通過 wheel／sdist 安裝測試，包含原生符號連結逃逸測試。每個安裝包執行 46 項測試：Windows 全部通過；macOS／Linux 通過 45 項，只跳過 Windows 專屬 junction 測試。CI 強制執行原生符號連結測試，本機環境仍可能缺少權限。已測試 Python 3.11，並非所有較新支援版本均已逐一驗證。
+
+後續：固定版本生產影子驗證、受控寫入提案、來源適配器及明確同意後的可選語義檢索。
 
 [架構](docs/architecture.md) · [設定](docs/configuration.md) · [模板](templates/) · [虛構 Vault](examples/) · [貢獻](CONTRIBUTING.md) · [MIT](LICENSE) · [第三方聲明](THIRD_PARTY.md) · [發布計畫](docs/github-release-plan.md)。

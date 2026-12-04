@@ -1,0 +1,268 @@
+{
+  "version": 1,
+  "project_version": "0.1.0",
+  "publication": "not_authorized",
+  "manifest_policy": "This file is excluded from its own file hashes; verify it through Git or an external digest.",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c",
+      "bytes": 19
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "sha256": "f4bb9a03a772cc4e463923feeecb8fd4fc71bcc27bbd248bee07c966d5918cdd",
+      "bytes": 629
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "c7f0336c29224473d27babf8fbd8fbdf76201704b3b560ef46ad3897f2b7275f",
+      "bytes": 80
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "552520cf318d06d949bd5ba8004b3df9ed776bdbdb859a6ecf78cbd8bb0f54f7",
+      "bytes": 569
+    },
+    {
+      "path": "constraints/windows-py311.lock",
+      "sha256": "84021be7271adae944fdd9fa936c27e971012f62f33d36dce1c5141d6c431ab8",
+      "bytes": 3787
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "933c7c64638ceacdb23e5b738bc0632ca342094695ab6f8e6c03aeb0b6b73375",
+      "bytes": 667
+    },
+    {
+      "path": "docs/architecture.md",
+      "sha256": "f95c21d99daf0d4ce32ea567fdc760a4f0668276a44dbc90afd823833154bf65",
+      "bytes": 1169
+    },
+    {
+      "path": "docs/clients.md",
+      "sha256": "1d044461e9ddbaeb475f7580486f0ac17d08955f499bc5036ee61f977c0e9999",
+      "bytes": 1138
+    },
+    {
+      "path": "docs/configuration.md",
+      "sha256": "ed55e3f9db69d9c943440ec6c4d06144ea4fdad62b3c0d6206eeb3a37cefaf73",
+      "bytes": 1937
+    },
+    {
+      "path": "docs/github-release-plan.md",
+      "sha256": "2c6dc4fded4edac93100f315820edb57227d7a31e76b86dff8d425772fd221bb",
+      "bytes": 1284
+    },
+    {
+      "path": "docs/licenses.md",
+      "sha256": "5ba2a206231cffd9115b17f8946faa027500f5d4dea2bd9428c8e46d69edbfa2",
+      "bytes": 774
+    },
+    {
+      "path": "docs/mcp-tools.schema.json",
+      "sha256": "e60673740b6b6ace02a4c2365fa47e1e1485665ad04741e23101c64eb62714d7",
+      "bytes": 7488
+    },
+    {
+      "path": "docs/obsidian-integration.md",
+      "sha256": "cac3e23afdb238b4cfb145bb4127e88439352cab55f9b96d9b27e584f9514da8",
+      "bytes": 2342
+    },
+    {
+      "path": "docs/privacy.md",
+      "sha256": "6c0296dc8a1498b7e1c939bdc0c66c388c5c03fff4b3d2eb077e224e73b37007",
+      "bytes": 725
+    },
+    {
+      "path": "docs/release-review.md",
+      "sha256": "a58357f7ce0ba241951089baf64b75001a40bf930fe7f137205da76f2d25bd08",
+      "bytes": 1393
+    },
+    {
+      "path": "docs/testing-recovery.md",
+      "sha256": "d20e2f122189fff5780d804fcc2ffad45b767778e9445a95eb4573acb589c26e",
+      "bytes": 1160
+    },
+    {
+      "path": "docs/tools.md",
+      "sha256": "7030f6b5bb0daa88de13a83a3e8c5293412824ea2c4349d78bc32d3c83f3794d",
+      "bytes": 1942
+    },
+    {
+      "path": "examples/demo-config.json",
+      "sha256": "fcb19d71a381df54423f0dab09d452a2cfd87256f24fb0c46a46e4733e682a66",
+      "bytes": 273
+    },
+    {
+      "path": "examples/demo-vault/Notes/Journal/Garden.md",
+      "sha256": "ed5afff917531e400066f0e080b08715e59040ff390d288c47b9eb4d310f26e0",
+      "bytes": 135
+    },
+    {
+      "path": "examples/demo-vault/Notes/Journal/Moon.md",
+      "sha256": "e00fa2bae406370e6bf859228ea92bf8c58720143ba1e7be130bced9c9afb5a0",
+      "bytes": 151
+    },
+    {
+      "path": "examples/demo-vault/Notes/Learning/Lesson.md",
+      "sha256": "32d87795d8fcdb07a4b1fd5d9550b1e650dec4988accd5304f1d9857e55cb704",
+      "bytes": 148
+    },
+    {
+      "path": "examples/demo-vault/System/memory-ledger.json",
+      "sha256": "b71cf8d0eb118d8cb6306554aaad93493f2d3656bdcd1efa65d35fdc4635cfae",
+      "bytes": 4423
+    },
+    {
+      "path": "examples/demo-vault/System/sync-state.json",
+      "sha256": "3f772fcb33fa15af6f6a3bbe4a1ba986561b499c5ca4e5d681ba7ace0799d38d",
+      "bytes": 507
+    },
+    {
+      "path": "examples/README.md",
+      "sha256": "1740dbd31680571afa4c7ee1ca02f8626b861b3e1db1ce5774b9c6a86db6f2f4",
+      "bytes": 435
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "270189c5a85d1847242d45a02185603e7811093d844f8179a13e4dc08b1c30c7",
+      "bytes": 1069
+    },
+    {
+      "path": "MANIFEST.in",
+      "sha256": "df62fe3b2704642c37c00cb355f391d6da52b4f4261ce3a5c29b2bf62e662b9e",
+      "bytes": 292
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "ec5fdf3d133120ca6efc1b5eb0cedbd0ee3c7094c31618536fc4fd10bd3142fd",
+      "bytes": 900
+    },
+    {
+      "path": "README.md",
+      "sha256": "d7b7a476ed7d7feed4fd8f632685127b5fc1174a774bd9ee7eca59873f1f9dc0",
+      "bytes": 5445
+    },
+    {
+      "path": "README.zh-TW.md",
+      "sha256": "0c10e361f62047925e33ae451e18fcaad4bf6c1a830dcf94dbeace9d81c939b1",
+      "bytes": 4742
+    },
+    {
+      "path": "scripts/generate_demo.py",
+      "sha256": "def57246d84ed138538e39b80409d8aa9629d64757a5bc6288d43618bb3f6738",
+      "bytes": 2173
+    },
+    {
+      "path": "scripts/privacy_check.py",
+      "sha256": "12bcb90bf82e68e5d535a3c0b2ff6a5fb13e52a3f60d88b0e8a119d319845e05",
+      "bytes": 1964
+    },
+    {
+      "path": "scripts/run_tests.py",
+      "sha256": "152143d9556631d51be196711ef719544864fff5e3868437a38be00ae612b403",
+      "bytes": 1191
+    },
+    {
+      "path": "SECURITY.md",
+      "sha256": "5eaa425993363366a89e89b706c0c6c2ac9b8ac6d6a479d371cca8a084de6f1a",
+      "bytes": 1277
+    },
+    {
+      "path": "src/jadesmemory/__init__.py",
+      "sha256": "cb47bd8ff02eadda39ee6b21bdbc143989cf0061804cf4ae9df4b7ab82413788",
+      "bytes": 98
+    },
+    {
+      "path": "src/jadesmemory/__main__.py",
+      "sha256": "6743ffb42a0c48b4732dc536b2af3f38c62829faa7efbb79b63354562ad04384",
+      "bytes": 807
+    },
+    {
+      "path": "src/jadesmemory/adapters.py",
+      "sha256": "8702e05db36c023f55e7fb37a4d4dd900f9c6a4996f67b8540f552e23cbbdf1b",
+      "bytes": 969
+    },
+    {
+      "path": "src/jadesmemory/common.py",
+      "sha256": "49188142f85ef21237979f291ef9bf7f7e9f92cd0409c3d6bc26e4036fbe9c3a",
+      "bytes": 1061
+    },
+    {
+      "path": "src/jadesmemory/config.py",
+      "sha256": "3e5bdbcacdc96dde898a3289b99831530b15a78cdeaecc2f3d661ce25ec0b1e8",
+      "bytes": 3757
+    },
+    {
+      "path": "src/jadesmemory/core.py",
+      "sha256": "d87637efe34768e7f7da671424dd7824d2e840118ee3564081f047526b23608c",
+      "bytes": 4525
+    },
+    {
+      "path": "src/jadesmemory/dashboard.py",
+      "sha256": "c6c0700e10abe287ed28feef0cb43e5ec3371012582ce614f2d4e0ea1a7b513e",
+      "bytes": 2444
+    },
+    {
+      "path": "src/jadesmemory/envelope.py",
+      "sha256": "57a2e4e9cdae065aa95d3c30e260ef7c0fa5cf2998974fd555e3919a0b3a3c11",
+      "bytes": 2034
+    },
+    {
+      "path": "src/jadesmemory/mcp_server.py",
+      "sha256": "2daa5288f166f2f901a31fbc266b3a240a087fa509c3f41c0c140b29a9cc8aa0",
+      "bytes": 3999
+    },
+    {
+      "path": "src/jadesmemory/query.py",
+      "sha256": "73b95bfa02fb210095661b2c6d88e58335ee3064f20fdb73a3fadf13d5dbdde8",
+      "bytes": 11711
+    },
+    {
+      "path": "src/jadesmemory/storage.py",
+      "sha256": "e791613b571424704d81214222f1f7d75838d7864080f8dd7fa5d4a6b8b70d7f",
+      "bytes": 3538
+    },
+    {
+      "path": "src/jadesmemory/validation.py",
+      "sha256": "be20c62840df7fae1a787a47dfceb03caf77a96e1d3a6cc3812878f831f9a8b3",
+      "bytes": 1613
+    },
+    {
+      "path": "templates/Daily.md",
+      "sha256": "36156825cf98bb58ba64ed4c99b8ef7ff8b887d4e84a99681d292a96e7b96d99",
+      "bytes": 195
+    },
+    {
+      "path": "templates/Memory.base",
+      "sha256": "6d2be831b09eb4104011684b7940a75c97f7ecfcfa82a00334b213e75f15b715",
+      "bytes": 358
+    },
+    {
+      "path": "templates/Memory.md",
+      "sha256": "fc6301289a387dc3165cae8d87be7ab9e0f9257a5a76d780cc53ffcfe7b101c5",
+      "bytes": 356
+    },
+    {
+      "path": "tests/test_memory.py",
+      "sha256": "29f72bdd00611e00136a2ef7abbc554b46411cd0c6687e44c0d2d2afbbaed4f4",
+      "bytes": 14927
+    },
+    {
+      "path": "tests/test_privacy.py",
+      "sha256": "c3fc2d323559853afdb3f63a26f76ceb9601841843b05462457dabc891b357db",
+      "bytes": 1465
+    },
+    {
+      "path": "tests/test_runner.py",
+      "sha256": "09c852180dfb6282ffba789d1a9f1f8c79c695e0ce5fc6d70cccbbec59a73e0e",
+      "bytes": 628
+    },
+    {
+      "path": "THIRD_PARTY.md",
+      "sha256": "c52e06105e82a52221157fbe6e32b6a967a32c2fd056859a8f580e833142ac1e",
+      "bytes": 2920
+    }
+  ]
+}

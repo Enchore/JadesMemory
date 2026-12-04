@@ -1,0 +1,7 @@
+include *.md LICENSE .gitattributes .gitignore pyproject.toml release-files.json
+recursive-include docs *.md *.json
+recursive-include scripts *.py
+recursive-include tests *.py
+recursive-include templates *.md *.base
+recursive-include examples *.md *.json
+recursive-include constraints *.lock

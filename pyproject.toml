@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools==84.1.0", "wheel==0.46.2"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jadesmemory"
+version = "0.1.0"
+description = "Configurable local memory core and read-only stdio MCP candidate"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Enchore Jade"}]
+maintainers = [{name = "Enchore Jade"}]
+requires-python = ">=3.11"
+dependencies = ["jsonschema==4.26.0", "portalocker==3.2.0", "tzdata==2025.3"]
+
+[project.optional-dependencies]
+mcp = ["mcp==1.30.0", "anyio>=4.14.2,<5", "certifi>=2026.10.18", "cryptography>=51.0.1,<52", "pydantic-settings>=2.14.2,<3", "PyJWT>=2.15.0,<3", "python-multipart>=0.0.31,<0.1", "starlette>=1.3.1,<2"]
+test = ["PyYAML==6.0.3"]
+
+[project.scripts]
+jadesmemory = "jadesmemory.__main__:main"
+jadesmemory-mcp = "jadesmemory.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

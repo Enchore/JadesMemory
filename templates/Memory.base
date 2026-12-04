@@ -1,0 +1,20 @@
+filters:
+  and:
+    - 'file.ext == "md"'
+    - 'file.hasTag("memory")'
+properties:
+  note.type:
+    displayName: Kind
+  note.event_time:
+    displayName: Event time
+  note.date:
+    displayName: Recorded date
+views:
+  - type: table
+    name: Memory notes
+    limit: 50
+    order:
+      - file.name
+      - note.type
+      - note.event_time
+      - note.date

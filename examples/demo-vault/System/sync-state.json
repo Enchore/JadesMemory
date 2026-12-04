@@ -1,0 +1,29 @@
+{
+  "last_sync": "2030-04-12T10:00:00+00:00",
+  "pipeline": {
+    "runs": {},
+    "tasks": {
+      "demo-task": {
+        "source": "demo-chat",
+        "status": "pending"
+      }
+    }
+  },
+  "sources": {
+    "demo-chat": {
+      "committed_checkpoint": null,
+      "inventory_complete": false,
+      "threads": [
+        {
+          "id": "demo-thread-moon"
+        },
+        {
+          "id": "demo-thread-garden"
+        },
+        {
+          "id": "demo-thread-lesson"
+        }
+      ]
+    }
+  }
+}

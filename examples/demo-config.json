@@ -1,0 +1,9 @@
+{
+  "vault_path": "demo-vault",
+  "ledger_path": "System/memory-ledger.json",
+  "state_path": "System/sync-state.json",
+  "note_roots": ["Notes"],
+  "categories": {"learning": ["Notes/Learning"], "life": ["Notes/Journal"]},
+  "timezone": "UTC",
+  "writes_enabled": false
+}

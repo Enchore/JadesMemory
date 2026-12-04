@@ -1,0 +1,125 @@
+{
+  "exclusions": [],
+  "memories": {
+    "52486c27-9158-5ff3-ab95-6060e3082e86": {
+      "assertion_status": "user_stated",
+      "created_at": "2030-04-12T10:00:00+00:00",
+      "event_key": "demo-moon",
+      "event_time": "2030-04-11T20:00:00+00:00",
+      "history": [],
+      "id": "52486c27-9158-5ff3-ab95-6060e3082e86",
+      "note_path": "Notes/Journal/Moon.md",
+      "revision": 1,
+      "sources": [
+        {
+          "content_hash": "3a591b3e0efa8da6aa11afcfb5ea9f6e1d9989d362d49711580dfa9c61c7c8de",
+          "length": 60,
+          "message_key": "aee85293-3e8d-5fca-9947-11dbec59b081",
+          "offset": 0,
+          "quote_hash": "3a591b3e0efa8da6aa11afcfb5ea9f6e1d9989d362d49711580dfa9c61c7c8de"
+        }
+      ],
+      "status": "active",
+      "text": "Example Person observed the Moon with a cardboard telescope.",
+      "updated_at": "2030-04-12T10:00:00+00:00"
+    },
+    "6c198ea1-a618-528b-b738-b774726b4f6a": {
+      "assertion_status": "user_stated",
+      "created_at": "2030-04-12T10:00:00+00:00",
+      "event_key": "demo-garden",
+      "event_time": "2030-04-12T09:00:00+00:00",
+      "history": [],
+      "id": "6c198ea1-a618-528b-b738-b774726b4f6a",
+      "note_path": "Notes/Journal/Garden.md",
+      "revision": 1,
+      "sources": [
+        {
+          "content_hash": "2ef11cf8dc6893f9622f6d146165baecad9e1f3b8742d00848adb0dff4983a42",
+          "length": 42,
+          "message_key": "4c1b81ff-173a-5e95-ab5f-218c84635e41",
+          "offset": 0,
+          "quote_hash": "2ef11cf8dc6893f9622f6d146165baecad9e1f3b8742d00848adb0dff4983a42"
+        }
+      ],
+      "status": "active",
+      "text": "Example Person planted mint in a blue pot.",
+      "updated_at": "2030-04-12T10:00:00+00:00"
+    },
+    "98b99bcf-c334-50e4-91c9-7533b7e17346": {
+      "assertion_status": "user_stated",
+      "created_at": "2030-04-12T10:00:00+00:00",
+      "event_key": "demo-lesson",
+      "event_time": null,
+      "history": [],
+      "id": "98b99bcf-c334-50e4-91c9-7533b7e17346",
+      "note_path": "Notes/Learning/Lesson.md",
+      "revision": 1,
+      "sources": [
+        {
+          "content_hash": "eda4b0a8cc0756ead3525394c3a192488d0e58ee66ecd1add7267e070f6c4e6d",
+          "length": 55,
+          "message_key": "927ed1b6-2494-580f-9511-45e851372525",
+          "offset": 0,
+          "quote_hash": "eda4b0a8cc0756ead3525394c3a192488d0e58ee66ecd1add7267e070f6c4e6d"
+        }
+      ],
+      "status": "active",
+      "text": "Example Person practiced the fictional Lunari alphabet.",
+      "updated_at": "2030-04-12T10:00:00+00:00"
+    }
+  },
+  "messages": {
+    "4c1b81ff-173a-5e95-ab5f-218c84635e41": {
+      "current": {
+        "blockers": [],
+        "captured_at": "2030-04-12T10:00:00+00:00",
+        "content_hash": "2ef11cf8dc6893f9622f6d146165baecad9e1f3b8742d00848adb0dff4983a42",
+        "cursor": null,
+        "message_id": "demo-message-garden",
+        "message_key": "4c1b81ff-173a-5e95-ab5f-218c84635e41",
+        "role": "user",
+        "source": "demo-chat",
+        "source_updated_at": 1000,
+        "thread_id": "demo-thread-garden",
+        "turn_id": "demo-turn-garden"
+      },
+      "status": "observed",
+      "versions": []
+    },
+    "927ed1b6-2494-580f-9511-45e851372525": {
+      "current": {
+        "blockers": [],
+        "captured_at": "2030-04-12T10:00:00+00:00",
+        "content_hash": "eda4b0a8cc0756ead3525394c3a192488d0e58ee66ecd1add7267e070f6c4e6d",
+        "cursor": null,
+        "message_id": "demo-message-lesson",
+        "message_key": "927ed1b6-2494-580f-9511-45e851372525",
+        "role": "user",
+        "source": "demo-chat",
+        "source_updated_at": 1000,
+        "thread_id": "demo-thread-lesson",
+        "turn_id": "demo-turn-lesson"
+      },
+      "status": "observed",
+      "versions": []
+    },
+    "aee85293-3e8d-5fca-9947-11dbec59b081": {
+      "current": {
+        "blockers": [],
+        "captured_at": "2030-04-12T10:00:00+00:00",
+        "content_hash": "3a591b3e0efa8da6aa11afcfb5ea9f6e1d9989d362d49711580dfa9c61c7c8de",
+        "cursor": null,
+        "message_id": "demo-message-moon",
+        "message_key": "aee85293-3e8d-5fca-9947-11dbec59b081",
+        "role": "user",
+        "source": "demo-chat",
+        "source_updated_at": 1000,
+        "thread_id": "demo-thread-moon",
+        "turn_id": "demo-turn-moon"
+      },
+      "status": "observed",
+      "versions": []
+    }
+  },
+  "schema_version": 1
+}
